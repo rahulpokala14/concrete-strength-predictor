@@ -1,0 +1,4 @@
+Model,CV R2,Test R2,MAE (MPa),RMSE (MPa)
+Linear Regression,0.815,0.814,5.77,7.45
+Random Forest,0.898,0.92,3.41,4.87
+Gradient Boosting,0.916,0.936,3.19,4.37
